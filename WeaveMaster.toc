@@ -1,0 +1,14 @@
+## Interface: 20504
+## Title: WeaveMaster
+## Notes: Survival Hunter melee-weaving assistant for TBC Classic
+## Author: OpenAI
+## Version: 2.0.0-alpha7
+## SavedVariables: WeaveMasterDB
+
+Constants.lua
+Config.lua
+UI/HUD.lua
+Engine/Swing.lua
+Engine/Calibration.lua
+Engine/Decision.lua
+Core.lua
